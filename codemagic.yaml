@@ -1,0 +1,11 @@
+workflows:
+  flutter-android-debug:
+    name: Flutter Android Debug
+    environment:
+      flutter: stable
+    scripts:
+      - flutter packages pub get
+      - flutter build apk --debug
+    artifacts:
+      - build/app/outputs/flutter-apk/app-debug.apk
+      
